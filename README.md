@@ -48,6 +48,8 @@ If you already have a local checkout, start at its repository root. On systems w
 
 ## Usage
 
+For a quick start in a Python editor, open `optimus/__main__.py` and run that file. With no arguments it prints the nine synthetic results as JSON. You can also run `python optimus/__main__.py` from the repository root. The other files in `optimus/` provide code used by this entry point.
+
 Compare one pre-paired exchange. The JSON includes the normalized values and the outcome for each field.
 
 ```text

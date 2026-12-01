@@ -29,6 +29,14 @@ class DemoTests(unittest.TestCase):
 
 
 class CommandLineTests(unittest.TestCase):
+    def test_direct_script_runs_demo_from_another_directory(self):
+        root = Path(__file__).resolve().parents[1]
+        process = subprocess.run(
+            [sys.executable, str(root / "optimus" / "__main__.py")],
+            cwd=root / "optimus", capture_output=True, text=True, encoding="utf-8", check=True,
+        )
+        self.assertEqual(len(json.loads(process.stdout)), len(run_demo()))
+
     def test_check_returns_structured_field_evidence(self):
         process = subprocess.run(
             [sys.executable, "-m", "optimus", "check", "--controller", "Heading 160",
