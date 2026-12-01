@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Use this citation for the public software demonstration. The OPTIMUS hackathon team created the original prototype."
+title: "OPTIMUS — AI-Powered Aviation Communication Integrity Monitoring"
+type: software
+authors:
+  - alias: "imaadShadab"
+repository-code: "https://github.com/imaadShadab/OPTIMUS"
+keywords:
+  - air traffic control
+  - pilot readback
+  - discrepancy detection
+  - research software

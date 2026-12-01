@@ -1,0 +1,56 @@
+[
+  {
+    "id": "flight-level-match",
+    "controller": "Climb and maintain flight level two five zero.",
+    "pilot": "Climbing to FL250.",
+    "expected_status": "verified"
+  },
+  {
+    "id": "flight-level-change",
+    "controller": "Maintain flight level one nine zero.",
+    "pilot": "Maintaining FL180.",
+    "expected_status": "discrepancy"
+  },
+  {
+    "id": "heading-change",
+    "controller": "Fly heading zero fower fife.",
+    "pilot": "Heading 055.",
+    "expected_status": "discrepancy"
+  },
+  {
+    "id": "turn-reversal",
+    "controller": "Turn right heading three two zero.",
+    "pilot": "Left heading 320.",
+    "expected_status": "discrepancy"
+  },
+  {
+    "id": "runway-match",
+    "controller": "Runway two six centre, cleared to land.",
+    "pilot": "Runway 26C cleared to land.",
+    "expected_status": "verified"
+  },
+  {
+    "id": "runway-side-change",
+    "controller": "Runway one six left, cleared to land.",
+    "pilot": "Runway 16R cleared to land.",
+    "expected_status": "discrepancy"
+  },
+  {
+    "id": "partial-readback",
+    "controller": "Descend to flight level one seven zero; fly heading 085.",
+    "pilot": "Descending to FL170.",
+    "expected_status": "incomplete"
+  },
+  {
+    "id": "acknowledgment-only",
+    "controller": "Runway 08 left, line up and wait.",
+    "pilot": "Roger.",
+    "expected_status": "incomplete"
+  },
+  {
+    "id": "outside-grammar",
+    "controller": "Maintain present speed.",
+    "pilot": "Maintaining present speed.",
+    "expected_status": "unsupported"
+  }
+]
